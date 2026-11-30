@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background-color: white;
+    border: 5px double #555;
+}
+
+header {
+    background-color: #222222;
+    padding: 25px;
+    text-align: right;
+}
+
+header h1 {
+    color: white;
+    font-size: 32px;
+}
+
+.tarjetas {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.tarjeta {
+    flex: 1;
+    min-height: 500px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.gucci {
+    background-color: #dce8d5;
+    border-top: 8px solid #1b4d3e;
+}
+
+.prada {
+    background-color: #eeeeee;
+    border-top: 8px solid #111111;
+}
+
+.louis {
+    background-color: #ead8b7;
+    border-top: 8px solid #6b4423;
+}
+
+.foto {
+    width: 100%;
+    height: 220px;
+
+    background-color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 25px;
+
+    overflow: hidden;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.contenido h2 {
+    text-align: center;
+    font-size: 22px;
+
+    margin-bottom: 20px;
+}
+
+
+.contenido p {
+    font-size: 16px;
+
+    line-height: 1.5;
+
+    margin-bottom: 15px;
+
+    text-align: justify;
+}
+
+
+@media (max-width: 768px) {
+
+    .tarjetas {
+        flex-wrap: wrap;
+    }
+
+    .tarjeta {
+        flex: 1 1 50%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .contenedor {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+
+    header {
+        text-align: center;
+        padding: 20px;
+    }
+
+
+    header h1 {
+        font-size: 26px;
+    }
+
+
+    .tarjetas {
+        flex-direction: column;
+    }
+
+
+    .tarjeta {
+        width: 100%;
+        min-height: auto;
+    }
+
+
+    .foto {
+        height: 180px;
+    }
+
+
+    .contenido h2 {
+        font-size: 20px;
+    }
+
+
+    .contenido p {
+        font-size: 15px;
+    }
+
+}
